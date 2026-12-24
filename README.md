@@ -11,3 +11,7 @@ shadcn-style project (the code imports siblings as @/components/ui/<name>).
 npm packages used: gsap, react
 
 License: MIT. Author: Kedhareswer Naidu (https://kedhar.pages.dev).
+
+
+
+PULL DEMO
